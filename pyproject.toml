@@ -1,0 +1,11 @@
+[project]
+name = "exercise-3-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "anthropic>=0.104.1",
+    "claude-agent-sdk>=0.1.0",
+    "python-dotenv>=1.0.0",
+]
